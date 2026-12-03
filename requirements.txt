@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+sentence-transformers
+sentencepiece
+pillow
+pandas
+numpy
+scikit-learn
+tqdm
+deep-translator
